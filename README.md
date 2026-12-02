@@ -8,7 +8,7 @@ MSc student in **Biological and Medical Data Analysis** at HSE University. My in
 
 **[Gene Expression Analysis](https://github.com/admukhortikova/hse23_hw5)** — bioinformatics coursework with a reproducible main reanalysis of GEO GSE103967 (34,016 genes and 1,486 cells matched to the original annotations); marker heatmap, PCA and UMAP figures and source code are available.
 
-**[Genome Assembly and Read Quality Control](https://github.com/admukhortikova/hse23_hw1)** — sequencing quality control, trimming, and assembly with FastQC, MultiQC, seqtk, and Platanus; includes a notebook and assembly outputs from coursework.
+**[Genome Assembly and Read Quality Control](https://github.com/admukhortikova/hse23_hw1)** — bioinformatics coursework on read quality control and Platanus assembly. Includes original assembly FASTA files, a notebook, and reproducible post-hoc metrics (contigs, scaffolds and gap closing), verified with GitHub Actions.
 
 ## Research
 
