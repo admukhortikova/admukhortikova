@@ -1,28 +1,25 @@
-# Hi, I’m Anastasiia 👋
+# Anastasiia Mukhortikova
 
-I’m an **MSc student in Biological and Medical Data Analysis at HSE University**, interested in **machine learning, representation learning, computational biology, and AI for science**.
+MSc student in **Biological and Medical Data Analysis** at HSE University. My interests include machine learning, computational biology, molecular representations, and empirical model evaluation.
 
-My current research concerns machine learning for **DNA-encoded small-molecule libraries**, with particular attention to molecular representations, model generalization, and evaluation on structurally different compounds. I have also worked in software testing and Python-based test automation.
+## Selected work
 
-### Research and technical interests
+**[Molecular ML Baselines](https://github.com/admukhortikova/molecular-ml-baselines)** — reproducible molecular classification on MoleculeNet BACE using RDKit Morgan fingerprints and Random Forest. A scaffold-group holdout gave ROC-AUC **0.879** and average precision **0.875** (288 test molecules; seed 42). The repository includes automated tests, GitHub Actions, and a discussion of evaluation limitations. These are single-split results, not cross-validation estimates.
 
-- Machine learning for molecular and biomedical data
-- RDKit, scikit-learn, PyTorch, GNNs, and 3D molecular features
-- Bioinformatics, metagenomics, and reproducible scientific computing
-- Model robustness and representation learning
+**[Gene Expression Analysis](https://github.com/admukhortikova/hse23_hw5)** — course project exploring gene expression through heatmaps, PCA, and UMAP.
 
-### Selected public work
+**[Genome Assembly and Read Quality Control](https://github.com/admukhortikova/hse23_hw1)** — sequencing QC, read trimming, and assembly using FastQC, MultiQC, seqtk, and Platanus (coursework).
 
-- [Gene-expression analysis](https://github.com/admukhortikova/hse23_hw5) — course assignment exploring TPM, heatmaps, PCA and UMAP to study cell populations.
-- [Sequencing read QC and genome assembly](https://github.com/admukhortikova/hse23_hw1) — bioinformatics coursework using FastQC, MultiQC, seqtk and Platanus.
-- [Pharma marketing calendar](https://github.com/admukhortikova/pharma-marketing-calendar) — web application for campaign planning with AI-supported features (software project, separate from ML research).
+**[Pharma Marketing Calendar](https://github.com/admukhortikova/pharma-marketing-calendar)** — software project for pharmaceutical campaign planning and analytics.
 
-### Current research
+## Research
 
-**Master’s thesis (in progress):** *Machine Learning and Structure-Based Analysis of DNA-Encoded Small-Molecule Libraries: A Case Study of PGK2 Kinase*. Compared classical models, convolutional architectures, graph neural networks and molecular representations, with an emphasis on generalization. *The original thesis code is not published here.*
+My MSc research examines machine learning and structure-based analysis of **DNA-encoded small-molecule libraries**, using PGK2 as a case study. It includes comparisons of classical machine learning, convolutional models, graph neural networks, and molecular representations, with an emphasis on generalization to structurally different molecules.
 
-### Next portfolio project
+The BACE benchmark linked above is an independent project on public data, **not** the original code from my thesis.
 
-An independent **Molecular ML Baselines** project using the public MoleculeNet BACE dataset, Morgan fingerprints and scaffold-aware evaluation. This will be added after the experiment is run and verified.
+## Technical skills
 
-**Contact:** admukhortikova@gmail.com
+Python, R, SQL, Bash; RDKit, scikit-learn, PyTorch, PyTorch Geometric; bioinformatics workflows and software testing.
+
+Contact: admukhortikova@gmail.com
