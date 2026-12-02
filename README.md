@@ -4,7 +4,7 @@ MSc student in **Biological and Medical Data Analysis** at HSE University. My in
 
 ## Selected projects
 
-**[Molecular ML Baselines](https://github.com/admukhortikova/molecular-ml-baselines)** — molecular activity classification on the public MoleculeNet BACE dataset using RDKit Morgan fingerprints and Random Forest. Compared Random Forest and CatBoost on 10 paired scaffold-group holdouts. Random Forest reached **ROC-AUC 0.881 ± 0.017** and **average precision 0.837 ± 0.033**; CatBoost reached **0.873 ± 0.021** and **0.832 ± 0.029**, respectively (mean ± standard deviation). Includes reproducible code, tests, comparison plots, and GitHub Actions. These are split-to-split statistics, not confidence intervals.
+**[Molecular ML Baselines](https://github.com/admukhortikova/molecular-ml-baselines)** — molecular activity classification on the public MoleculeNet BACE dataset using RDKit Morgan fingerprints and Random Forest. Compared Random Forest and CatBoost on 10 paired scaffold-group holdouts. Random Forest reached **ROC-AUC 0.881 ± 0.017** and **average precision 0.837 ± 0.033**; CatBoost reached **0.873 ± 0.021** and **0.832 ± 0.029**, respectively (mean ± standard deviation). A further matched comparison tested Morgan fingerprints against 17 RDKit 2D descriptors; Morgan yielded higher mean ROC-AUC and average precision with both models under the fixed settings. Includes reproducible code, tests, comparison plots, and GitHub Actions. Reported standard deviations describe variation across overlapping scaffold splits, not confidence intervals.
 
 **[Gene Expression Analysis](https://github.com/admukhortikova/hse23_hw5)** — bioinformatics coursework using expression heatmaps, PCA, and UMAP; figures and the original notebook link are available.
 
