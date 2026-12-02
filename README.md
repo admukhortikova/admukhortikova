@@ -4,7 +4,7 @@ MSc student in **Biological and Medical Data Analysis** at HSE University. My in
 
 ## Selected projects
 
-**[Molecular ML Baselines](https://github.com/admukhortikova/molecular-ml-baselines)** — molecular activity classification on the public MoleculeNet BACE dataset using RDKit Morgan fingerprints and Random Forest. Across 10 scaffold-group holdouts: **ROC-AUC 0.881 ± 0.017** and **average precision 0.837 ± 0.033** (mean ± sample standard deviation). Includes reproducible code, tests, ROC/PR curves, and GitHub Actions. These are split-to-split statistics, not confidence intervals.
+**[Molecular ML Baselines](https://github.com/admukhortikova/molecular-ml-baselines)** — molecular activity classification on the public MoleculeNet BACE dataset using RDKit Morgan fingerprints and Random Forest. Compared Random Forest and CatBoost on 10 paired scaffold-group holdouts. Random Forest reached **ROC-AUC 0.881 ± 0.017** and **average precision 0.837 ± 0.033**; CatBoost reached **0.873 ± 0.021** and **0.832 ± 0.029**, respectively (mean ± standard deviation). Includes reproducible code, tests, comparison plots, and GitHub Actions. These are split-to-split statistics, not confidence intervals.
 
 **[Gene Expression Analysis](https://github.com/admukhortikova/hse23_hw5)** — bioinformatics coursework using expression heatmaps, PCA, and UMAP; figures and the original notebook link are available.
 
